@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "tatasafkbot",
   "bot-account": {
-    "username": "YourBotUsername",
-    "password": "",
+    "username": "TatasAfkBot",
+    "password": "peerrot",
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "perperrot.aternos.me:",
+    "port": 58900,
     "version": "",
     "try-creative": false
   },
